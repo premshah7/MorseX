@@ -27,7 +27,6 @@ A **modern Flutter-based Morse Code translator app** that converts **text to Mor
 | **Dart** | Primary programming language |
 | **GetX** | State management and routing |
 | **MVC** | App architecture pattern |
-| **SQLite (optional)** | Local storage for saved conversions |
 
 🧠 **How It Works**
 

@@ -28,6 +28,8 @@ A **modern Flutter-based Morse Code translator app** that converts **text to Mor
 | **GetX** | State management and routing |
 | **MVC** | App architecture pattern |
 
+---
+
 🧠 **How It Works**
 
 Each character entered by the user is mapped to its Morse equivalent using a predefined dictionary.
@@ -39,6 +41,8 @@ Morse code (dots and dashes)
 Sound or vibration patterns
 
 The reverse translation (Morse → Text) is also supported.
+
+---
 
 💡 **Future Enhancements**
 
